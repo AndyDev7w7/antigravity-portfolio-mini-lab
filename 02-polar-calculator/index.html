@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polar Calculator ❄️</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    
+    <div class="app-container">
+        <!-- Navegación superior -->
+        <header class="app-header">
+            <a href="../index.html" class="back-link">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                Volver al Lab
+            </a>
+            <div class="brand">
+                <span class="logo-emoji">❄️</span>
+                <h1>Polar Calculator</h1>
+            </div>
+            <div class="user-badge">Frozen Logic</div>
+        </header>
+
+        <!-- Calculadora Principal -->
+        <main class="calculator-layout">
+            
+            <!-- Panel de la calculadora -->
+            <div class="calculator-box">
+                <!-- Pantalla -->
+                <div class="calculator-screen">
+                    <div id="screen-expr" class="screen-expression"></div>
+                    <div id="screen-result" class="screen-value">0</div>
+                </div>
+                
+                <!-- Botones -->
+                <div class="calculator-keys">
+                    <button class="key key-func" data-action="clear">AC</button>
+                    <button class="key key-func" data-action="delete">DEL</button>
+                    <button class="key key-operator" data-val="%">%</button>
+                    <button class="key key-operator" data-val="/">÷</button>
+                    
+                    <button class="key key-num" data-val="7">7</button>
+                    <button class="key key-num" data-val="8">8</button>
+                    <button class="key key-num" data-val="9">9</button>
+                    <button class="key key-operator" data-val="*">×</button>
+                    
+                    <button class="key key-num" data-val="4">4</button>
+                    <button class="key key-num" data-val="5">5</button>
+                    <button class="key key-num" data-val="6">6</button>
+                    <button class="key key-operator" data-val="-">-</button>
+                    
+                    <button class="key key-num" data-val="1">1</button>
+                    <button class="key key-num" data-val="2">2</button>
+                    <button class="key key-num" data-val="3">3</button>
+                    <button class="key key-operator" data-val="+">+</button>
+                    
+                    <button class="key key-num double-width" data-val="0">0</button>
+                    <button class="key key-num" data-val=".">.</button>
+                    <button class="key key-equals" data-action="calculate">=</button>
+                </div>
+            </div>
+
+            <!-- Panel de historial -->
+            <div class="history-box">
+                <div class="history-header">
+                    <h3>Historial Polar</h3>
+                    <button id="clear-history-btn" class="clear-history-btn" title="Limpiar historial">Limpiar</button>
+                </div>
+                <div id="history-list" class="history-list">
+                    <div class="history-empty">No hay cálculos recientes.</div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

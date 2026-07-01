@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LysOS - Tu Conciencia Digital Coexistente 🌌</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ambient-glow bg-glow-1"></div>
+    <div class="ambient-glow bg-glow-2"></div>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-back" title="Volver al Lab">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+            </a>
+            <a href="#" class="nav-logo">
+                <span class="logo-circle"></span>
+                <span>LysOS</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#features">Características</a></li>
+                <li><a href="#benefits">Beneficios</a></li>
+                <li><a href="#pricing">Planes</a></li>
+                <li><a href="#testimonials">Testimonios</a></li>
+            </ul>
+            <a href="#pricing" class="btn btn-nav">Comenzar</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content reveal">
+                <div class="hero-badge">Próxima Generación de Asistentes</div>
+                <h1>La inteligencia artificial que se adapta a tu <span>conciencia</span>.</h1>
+                <p>LysOS es un asistente de IA personal coexistente de alto rendimiento que unifica tu memoria cognitiva, tus flujos de trabajo y tus automatizaciones diarias en un entorno seguro y con estilo.</p>
+                <div class="hero-actions">
+                    <a href="#pricing" class="btn btn-primary">Descargar LysOS</a>
+                    <a href="#features" class="btn btn-secondary">Saber más</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual reveal">
+                <!-- SVG mock de interfaz de LysOS -->
+                <div class="interface-mock">
+                    <div class="mock-header">
+                        <div class="mock-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="mock-title">LysOS Shell v2.4</div>
+                    </div>
+                    <div class="mock-body">
+                        <div class="mock-sidebar">
+                            <div class="sidebar-item active"></div>
+                            <div class="sidebar-item"></div>
+                            <div class="sidebar-item"></div>
+                        </div>
+                        <div class="mock-main">
+                            <div class="mock-card">
+                                <div class="card-line short"></div>
+                                <div class="card-line"></div>
+                            </div>
+                            <div class="mock-chart">
+                                <svg viewBox="0 0 100 40" class="chart-svg">
+                                    <path d="M 0 30 Q 15 15, 30 25 T 60 5 T 90 20 L 100 20" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+                                    <path d="M 0 30 Q 15 15, 30 25 T 60 5 T 90 20 L 100 20 L 100 40 L 0 40 Z" fill="url(#chart-grad)" opacity="0.15"/>
+                                    <defs>
+                                        <linearGradient id="chart-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#2dd4bf"/>
+                                            <stop offset="100%" stop-color="transparent"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="mock-console">
+                                <span class="console-prompt">></span>
+                                <span class="console-text typing-effect">LysOS inicializado con éxito...</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Características -->
+    <section id="features" class="features-section section-padding">
+        <div class="section-container">
+            <div class="section-header text-center reveal">
+                <h2>Diseñado para Simplificar</h2>
+                <p class="section-desc">Olvídate de configurar prompts complejos. LysOS entiende tu contexto de forma nativa e interactúa contigo de manera fluida.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+                    </div>
+                    <h3>Integración Cognitiva</h3>
+                    <p>Conéctalo con tus notas, calendarios y archivos para que LysOS aprenda de tus prioridades.</p>
+                </div>
+                
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M7 11V7a5 5 0 0110 0v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+                    </div>
+                    <h3>Privacidad Extrema</h3>
+                    <p>Tus datos se encriptan localmente. LysOS trabaja sin subir tu información privada a servidores de terceros.</p>
+                </div>
+                
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="none"/></svg>
+                    </div>
+                    <h3>Automatización Veloz</h3>
+                    <p>Crea scripts y desencadena acciones complejas con comandos simples en lenguaje natural.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios (Dos Columnas) -->
+    <section id="benefits" class="benefits-section section-padding">
+        <div class="section-container">
+            <div class="benefit-row">
+                <div class="benefit-visual reveal">
+                    <div class="hologram-effect">
+                        <div class="ring ring-1"></div>
+                        <div class="ring ring-2"></div>
+                        <div class="ring ring-3"></div>
+                        <div class="core-node">🤖</div>
+                    </div>
+                </div>
+                <div class="benefit-content reveal">
+                    <h2>¿Por qué elegir LysOS?</h2>
+                    <p class="benefit-lead">Un entorno inteligente que coexiste contigo en segundo plano sin interrumpir tu concentración.</p>
+                    
+                    <ul class="benefit-list">
+                        <li>
+                            <span class="bullet-check">✓</span>
+                            <div>
+                                <strong>Consumo Ultra-Ligero:</strong> Consume menos memoria RAM que una pestaña de navegador promedio.
+                            </div>
+                        </li>
+                        <li>
+                            <span class="bullet-check">✓</span>
+                            <div>
+                                <strong>Soporte Multi-Dispositivo:</strong> Accede a tu entorno unificado desde móviles, tabletas y ordenadores.
+                            </div>
+                        </li>
+                        <li>
+                            <span class="bullet-check">✓</span>
+                            <div>
+                                <strong>Personalidad Adaptativa:</strong> Elige el tono de voz y nivel de humor de LysOS para que encaje contigo.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planes y Precios -->
+    <section id="pricing" class="pricing-section section-padding">
+        <div class="section-container">
+            <div class="section-header text-center reveal">
+                <h2>Elige tu Nivel de Poder</h2>
+                <p class="section-desc">Planes claros sin cargos ocultos ni letras pequeñas. Empieza gratis hoy mismo.</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Plan 1 -->
+                <div class="pricing-card reveal">
+                    <div class="plan-name">Compañero</div>
+                    <div class="plan-price">$0 <span>/ gratis</span></div>
+                    <p class="plan-desc">Perfecto para experimentar la inteligencia artificial local por primera vez.</p>
+                    <ul class="plan-features">
+                        <li><span>✓</span> Asistente básico de voz</li>
+                        <li><span>✓</span> Procesamiento local offline</li>
+                        <li><span>✓</span> Memoria cognitiva de 1GB</li>
+                        <li><span>✗</span> Sincronización en la nube</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary">Comenzar Gratis</a>
+                </div>
+
+                <!-- Plan 2 (Destacado) -->
+                <div class="pricing-card featured reveal">
+                    <div class="popular-tag">Recomendado</div>
+                    <div class="plan-name">Creador Pro</div>
+                    <div class="plan-price">$9 <span>/ mes</span></div>
+                    <p class="plan-desc">Diseñado para profesionales que buscan automatizar flujos complejos de trabajo.</p>
+                    <ul class="plan-features">
+                        <li><span>✓</span> Todo lo del plan Compañero</li>
+                        <li><span>✓</span> Memoria cognitiva ilimitada</li>
+                        <li><span>✓</span> Generación de código y análisis</li>
+                        <li><span>✓</span> Sincronización segura punto a punto</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Iniciar Prueba de 7 Días</a>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="pricing-card reveal">
+                    <div class="plan-name">Estudio</div>
+                    <div class="plan-price">$29 <span>/ mes</span></div>
+                    <p class="plan-desc">La solución definitiva para equipos creativos y de ingeniería de alto impacto.</p>
+                    <ul class="plan-features">
+                        <li><span>✓</span> Todo lo de Creador Pro</li>
+                        <li><span>✓</span> Acceso prioritario a modelos LLM</li>
+                        <li><span>✓</span> Consolas compartidas para equipos</li>
+                        <li><span>✓</span> Soporte técnico de Nekophrenic Lab</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary">Contactar Ventas</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios Slider -->
+    <section id="testimonials" class="testimonials-section section-padding">
+        <div class="section-container">
+            <div class="section-header text-center reveal">
+                <h2>¿Qué opinan en el Gremio?</h2>
+                <p class="section-desc">Desarrolladores, artistas y creadores comparten su experiencia diaria con LysOS.</p>
+            </div>
+
+            <!-- Carrusel de Testimonios -->
+            <div class="testimonial-slider reveal">
+                <div class="slide-container">
+                    <div class="testimonial-slide active">
+                        <p class="testimonial-quote">"LysOS cambió por completo mi forma de programar. La capacidad de buscar en mi historial de notas local y conectarlo con mi código de manera instantánea ahorra horas de frustración al día."</p>
+                        <div class="testimonial-author">
+                            <span class="author-avatar">💻</span>
+                            <div>
+                                <h4 class="author-name">Aiden V.</h4>
+                                <p class="author-role">Desarrollador Full Stack</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-slide">
+                        <p class="testimonial-quote">"El diseño oscuro premium de la interfaz me enamoró al instante, pero el verdadero poder es el consumo de recursos. Mi ordenador ya no suena como un motor de avión al levantar el asistente."</p>
+                        <div class="testimonial-author">
+                            <span class="author-avatar">🎨</span>
+                            <div>
+                                <h4 class="author-name">Neko G.</h4>
+                                <p class="author-role">Diseñadora de Experiencias UX</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <p class="testimonial-quote">"La privacidad local de LysOS me dio la confianza para trabajar con datos sensibles de clientes sin miedo a filtraciones de APIs corporativas. Absolutamente brillante."</p>
+                        <div class="testimonial-author">
+                            <span class="author-avatar">⚡</span>
+                            <div>
+                                <h4 class="author-name">Andy S.</h4>
+                                <p class="author-role">Consultor de Seguridad</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controles del Slider -->
+                <div class="slider-controls">
+                    <button class="slider-dot active" data-slide="0" aria-label="Slide 1"></button>
+                    <button class="slider-dot" data-slide="1" aria-label="Slide 2"></button>
+                    <button class="slider-dot" data-slide="2" aria-label="Slide 3"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-section section-padding">
+        <div class="cta-container text-center reveal">
+            <h2>¿Listo para coexistir con el futuro?</h2>
+            <p>Descarga LysOS en menos de un minuto y lleva tu productividad al siguiente nivel evolutivo.</p>
+            <a href="#pricing" class="btn btn-primary btn-cta">Forjar tu cuenta gratis</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-circle"></span>
+                <span>LysOS</span>
+            </div>
+            <p class="footer-text">© 2026 LysOS. Todos los derechos reservados. Diseñado bajo la supervisión de Nekophrenic Lab.</p>
+            <ul class="footer-links">
+                <li><a href="../index.html">Volver al Laboratorio</a></li>
+                <li><a href="./docs/portfolio-notes.md">Notas de Desarrollo</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aiko Notes 💜</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    
+    <div class="app-container">
+        <!-- Navegación superior -->
+        <header class="app-header">
+            <a href="../index.html" class="back-link">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                Volver al Lab
+            </a>
+            <div class="brand">
+                <span class="logo-emoji">💜</span>
+                <h1>Aiko Notes</h1>
+            </div>
+            <div class="user-badge">Nekophrenic Realm</div>
+        </header>
+
+        <!-- Sección de control -->
+        <section class="controls-section">
+            <div class="search-box">
+                <svg class="search-icon" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                <input type="text" id="search-input" placeholder="Buscar notas por título o contenido...">
+            </div>
+            <button id="add-note-btn" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Nueva Nota
+            </button>
+        </section>
+
+        <!-- Área de contenido principal -->
+        <main class="main-content">
+            <!-- Estado vacío -->
+            <div id="empty-state" class="empty-state">
+                <div class="empty-illustration">
+                    <svg viewBox="0 0 24 24" width="80" height="80">
+                        <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="#8b5cf6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        <polyline points="14 2 14 8 20 8" stroke="#8b5cf6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        <line x1="16" y1="13" x2="8" y2="13" stroke="#8b5cf6" stroke-dasharray="2 2" stroke-width="1.5"/>
+                        <line x1="16" y1="17" x2="8" y2="17" stroke="#8b5cf6" stroke-dasharray="2 2" stroke-width="1.5"/>
+                        <polyline points="10 9 9 9 8 9" stroke="#8b5cf6" stroke-dasharray="2 2" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <h3>Nada por aquí todavía, comandante.</h3>
+                <p>Aiko dejó esto ordenadito para ti. Empieza creando tu primera nota presionando el botón de arriba.</p>
+            </div>
+
+            <!-- Rejilla de notas -->
+            <div id="notes-grid" class="notes-grid hidden"></div>
+        </main>
+    </div>
+
+    <!-- Modal para crear/editar nota -->
+    <div id="note-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal">&times;</span>
+            <h2 id="modal-title-text">Crear Nueva Nota</h2>
+            <form id="note-form">
+                <input type="hidden" id="note-id">
+                
+                <div class="form-group">
+                    <label for="note-title">Título</label>
+                    <input type="text" id="note-title" required placeholder="Escribe el título de tu nota...">
+                </div>
+
+                <div class="form-group">
+                    <label for="note-content">Contenido</label>
+                    <textarea id="note-content" required rows="6" placeholder="Escribe tus pensamientos aquí..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Color de la Nota</label>
+                    <div class="color-picker">
+                        <label class="color-option option-purple">
+                            <input type="radio" name="note-color" value="purple" checked>
+                            <span class="color-dot"></span>
+                        </label>
+                        <label class="color-option option-blue">
+                            <input type="radio" name="note-color" value="blue">
+                            <span class="color-dot"></span>
+                        </label>
+                        <label class="color-option option-emerald">
+                            <input type="radio" name="note-color" value="emerald">
+                            <span class="color-dot"></span>
+                        </label>
+                        <label class="color-option option-amber">
+                            <input type="radio" name="note-color" value="amber">
+                            <span class="color-dot"></span>
+                        </label>
+                        <label class="color-option option-rose">
+                            <input type="radio" name="note-color" value="rose">
+                            <span class="color-dot"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" id="cancel-btn" class="btn btn-secondary">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Guardar Nota</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

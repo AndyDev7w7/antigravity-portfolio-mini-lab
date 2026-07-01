@@ -1,0 +1,13 @@
+# Sistema y temporales
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+*.workspace

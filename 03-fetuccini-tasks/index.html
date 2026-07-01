@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetuccini Tasks 🍝</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    
+    <div class="app-container">
+        <!-- Navegación superior -->
+        <header class="app-header">
+            <a href="../index.html" class="back-link">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                Volver al Lab
+            </a>
+            <div class="brand">
+                <span class="logo-emoji">🍝</span>
+                <h1>Fetuccini Tasks</h1>
+            </div>
+            <div class="user-badge">Chef Productivity</div>
+        </header>
+
+        <!-- Contenedor Principal de Tareas -->
+        <main class="tasks-container">
+            
+            <!-- Burbuja de comentarios de Fetuccini (Chef Bot) -->
+            <div class="chef-bubble-box">
+                <div class="chef-avatar">🧑‍🍳</div>
+                <div class="chef-speech">
+                    <p id="chef-message">¡Mamma mia! Bienvenido a tu cocina de productividad. ¿Qué cocinaremos hoy?</p>
+                </div>
+            </div>
+
+            <!-- Entrada de Tareas -->
+            <form id="task-form" class="task-form">
+                <input type="text" id="task-input" required placeholder="Escribe una nueva tarea (ej. Amasar código)...">
+                <button type="submit" class="btn btn-primary">Agregar</button>
+            </form>
+
+            <!-- Filtros de Tareas -->
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">Todas</button>
+                <button class="filter-tab" data-filter="active">Pendientes</button>
+                <button class="filter-tab" data-filter="completed">Completadas</button>
+            </div>
+
+            <!-- Lista de Tareas -->
+            <div class="tasks-list-wrapper">
+                <!-- Estado vacío -->
+                <div id="empty-state" class="empty-state">
+                    <div class="empty-illustration">🍝</div>
+                    <h3>Sin fideos en el plato, comandante.</h3>
+                    <p>Fetuccini está descansando en la alacena. Escribe una tarea arriba para poner a hervir el agua.</p>
+                </div>
+
+                <ul id="tasks-list" class="tasks-list"></ul>
+            </div>
+
+            <!-- Barra de estado final -->
+            <div class="tasks-footer">
+                <span id="pending-count">0 tareas pendientes</span>
+                <button id="clear-completed-btn" class="clear-completed-btn hidden">Limpiar completadas</button>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

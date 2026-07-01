@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furina Quiz Game 🎭🌊</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    
+    <div class="app-container">
+        <!-- Navegación superior -->
+        <header class="app-header">
+            <a href="../index.html" class="back-link">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                Volver al Lab
+            </a>
+            <div class="brand">
+                <span class="logo-emoji">🎭</span>
+                <h1>Furina Quiz</h1>
+            </div>
+            <div class="user-badge">Theatrical Show</div>
+        </header>
+
+        <!-- Escenario del Cuestionario -->
+        <main class="stage-container">
+            
+            <!-- PANTALLA 1: INICIO -->
+            <div id="screen-start" class="screen-box">
+                <div class="stage-icon">🌊</div>
+                <h2 class="theatre-title">¡Que empiece la función!</h2>
+                <p class="theatre-desc">El escenario está listo y los reflectores apuntan hacia ti. Demuestra tus conocimientos en tecnología, IA y cultura general. ¿Serás aclamado por el público o recibirás abucheos?</p>
+                <button id="start-btn" class="btn btn-primary btn-theatre">Iniciar Función</button>
+            </div>
+
+            <!-- PANTALLA 2: JUEGO -->
+            <div id="screen-quiz" class="screen-box hidden">
+                <!-- Barra de Progreso -->
+                <div class="quiz-progress-wrapper">
+                    <div class="progress-info">
+                        <span id="question-counter">Pregunta 1 de 5</span>
+                        <span id="quiz-timer" class="quiz-timer">Función en curso</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div id="progress-bar-fill" class="progress-bar-fill" style="width: 20%;"></div>
+                    </div>
+                </div>
+
+                <!-- Pregunta -->
+                <div class="question-container">
+                    <h3 id="question-text" class="question-text">¿Cargando pregunta teatral?</h3>
+                </div>
+
+                <!-- Opciones de Respuesta -->
+                <div id="options-container" class="options-grid">
+                    <!-- Las opciones se inyectarán con JS -->
+                </div>
+
+                <!-- Footer del Juego (Botón Siguiente) -->
+                <div class="quiz-actions">
+                    <div id="feedback-message" class="feedback-message"></div>
+                    <button id="next-btn" class="btn btn-primary next-btn hidden">Siguiente Escena</button>
+                </div>
+            </div>
+
+            <!-- PANTALLA 3: RESULTADOS -->
+            <div id="screen-results" class="screen-box hidden">
+                <div class="stage-icon" id="result-emoji">👑</div>
+                <h2 class="theatre-title" id="result-title">¡Ovación de Pie!</h2>
+                <div class="score-display">
+                    <span class="score-number" id="result-score">5/5</span>
+                    <span class="score-label">Respuestas correctas</span>
+                </div>
+                <p class="theatre-desc" id="result-desc">¡Una actuación verdaderamente divina! La crítica aclama tu intelecto y el público arroja flores al escenario.</p>
+                <button id="restart-btn" class="btn btn-primary btn-theatre">Reiniciar Función</button>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neko Password Forge 🐱⚔️</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    
+    <div class="app-container">
+        <!-- Navegación superior -->
+        <header class="app-header">
+            <a href="../index.html" class="back-link">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                Volver al Lab
+            </a>
+            <div class="brand">
+                <span class="logo-emoji">🐱</span>
+                <h1>Neko Password Forge</h1>
+            </div>
+            <div class="user-badge">Cybersecurity Lab</div>
+        </header>
+
+        <!-- Contenedor del Generador -->
+        <main class="forge-container">
+            
+            <!-- Visor de Contraseña Generada -->
+            <div class="password-display-box">
+                <div id="password-output" class="password-text placeholder-text">Generando clave...</div>
+                <button id="copy-btn" class="copy-btn" title="Copiar al portapapeles">
+                    <svg id="copy-icon" viewBox="0 0 24 24" width="20" height="20"><path d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m-6 4h10M10 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+                    <span id="copy-tooltip" class="copy-tooltip">Copiar</span>
+                </button>
+            </div>
+
+            <!-- Indicador de Fuerza -->
+            <div class="strength-meter-box">
+                <div class="strength-label">
+                    <span>Nivel de Cifrado:</span>
+                    <span id="strength-text" class="strength-val">Fuerte</span>
+                </div>
+                <div class="strength-bar-wrapper">
+                    <div id="strength-bar" class="strength-bar bar-strong"></div>
+                </div>
+            </div>
+
+            <!-- Panel de Controles -->
+            <div class="controls-panel">
+                
+                <!-- Longitud -->
+                <div class="control-row">
+                    <div class="control-label">
+                        <span>Longitud de Clave:</span>
+                        <span id="length-val" class="length-number">16</span>
+                    </div>
+                    <div class="range-slider-wrapper">
+                        <input type="range" id="length-slider" min="6" max="32" value="16">
+                    </div>
+                </div>
+
+                <div class="separator"></div>
+
+                <!-- Opciones / Checkboxes -->
+                <div class="options-grid">
+                    <label class="toggle-container">
+                        <input type="checkbox" id="opt-uppercase" checked>
+                        <span class="toggle-checkmark"></span>
+                        <span class="toggle-label">Mayúsculas (A-Z)</span>
+                    </label>
+
+                    <label class="toggle-container">
+                        <input type="checkbox" id="opt-lowercase" checked>
+                        <span class="toggle-checkmark"></span>
+                        <span class="toggle-label">Minúsculas (a-z)</span>
+                    </label>
+
+                    <label class="toggle-container">
+                        <input type="checkbox" id="opt-numbers" checked>
+                        <span class="toggle-checkmark"></span>
+                        <span class="toggle-label">Números (0-9)</span>
+                    </label>
+
+                    <label class="toggle-container">
+                        <input type="checkbox" id="opt-symbols" checked>
+                        <span class="toggle-checkmark"></span>
+                        <span class="toggle-label">Símbolos (!@#...)</span>
+                    </label>
+                </div>
+
+            </div>
+
+            <!-- Botón de Generar -->
+            <button id="generate-btn" class="btn btn-primary btn-forge">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+                Forjar Contraseña
+            </button>
+
+            <!-- Consola de Retroalimentación -->
+            <div class="terminal-feedback">
+                <span class="terminal-prompt">></span>
+                <span id="terminal-message" class="terminal-text">Contraseña forjada. Úsala con sabiduría.</span>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
